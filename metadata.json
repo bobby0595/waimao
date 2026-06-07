@@ -1,0 +1,7 @@
+{
+  "name": "全球贸易智搜 (Global Trade Intelligence Pro)",
+  "description": "专为中国外贸企业设计的海关数据提取与客户画像分析工具，集成 AI 搜索与智能开发建议。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
